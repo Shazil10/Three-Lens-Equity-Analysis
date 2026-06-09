@@ -2,6 +2,12 @@
 
 A three-lens equity research framework applied to Fortinet (FTNT), combining fundamental valuation, stochastic risk modeling, and machine-learning sentiment analysis to produce a triangulated price target.
 
+## Start Here
+
+**I encourage you to read the [10-pager summary](./10-pager%20summary.pdf) first.** It captures the core thesis, methodology, and conclusions in a digestible format.
+
+The documents below are deep dives into each lens and the full capstone thesis. They go into significantly more detail — read them if you want the full picture, but they are not required to understand the work.
+
 ## Lenses
 
 | Lens | Method | Key Output |
@@ -16,19 +22,8 @@ A three-lens equity research framework applied to Fortinet (FTNT), combining fun
 
 | File | Description |
 |------|-------------|
-| `FTNT Lens 2.ipynb` | Quantitative price simulation engine — six stochastic models, cross-validated calibration, Monte Carlo backtesting, and production VaR/risk forecasting |
-| `FTNT Lens 3.ipynb` | ML sentiment overlay — feature engineering (80+ technical/macro/sector features), ensemble classifier, walk-forward out-of-sample testing, and tactical signal generation |
-| `Final Capstone.pdf` | Full 160-page capstone thesis covering all three lenses, methodology, results, and appendix |
-
-## Quick Start
-
-```bash
-pip install numpy pandas matplotlib scipy statsmodels arch hmmlearn xgboost scikit-learn yfinance ta
-jupyter notebook
-```
-
-Open either notebook and run cells sequentially. Both pull price data via `yfinance`.
-
-## Full Thesis
-
-For the complete writeup (all three lenses + appendix), see [`Final Capstone.pdf`](./Final%20Capstone.pdf).
+| [`10-pager summary.pdf`](./10-pager%20summary.pdf) | **Recommended starting point** — concise overview of all three lenses, key findings, and verdict |
+| [`Lens 1.pdf`](./Lens%201.pdf) | Deep dive: fundamental valuation (DCF, comps, sensitivity analysis) |
+| [`Lens 2.pdf`](./Lens%202.pdf) | Deep dive: stochastic risk simulation — six models, Monte Carlo backtesting, VaR/risk forecasting |
+| [`Lens 3.pdf`](./Lens%203.pdf) | Deep dive: ML sentiment overlay — feature engineering, ensemble classifier, walk-forward validation |
+| [`Full Thesis Capstone.pdf`](./Full%20Thesis%20Capstone.pdf) | Full thesis capstone (~150 pages) — complete writeup covering all three lenses, methodology, results, and appendix |
